@@ -1,3 +1,3 @@
-<div>
-  <h1 style="color:orange">Amir Amj</h1>
+<div align='center' style="orange" >
+  <h1>Amir Amj</h1>
 </div>
