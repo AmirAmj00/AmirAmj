@@ -5,3 +5,11 @@
 <h1>🖥My Expertise</h1>
 <img src='https://skillicons.dev/icons?i=html,css,js,git,github,react,nextjs,tailwind,bootstrap,sass,py,materialui'/>
 <h1>🌐Socials</h1>
+
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@Amir_kaka) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@%D8%A7%D9%85%DB%8C%D8%B1%D8%B4%D8%A7%D9%87-%D8%B84%D8%B7) 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AmirAmj00&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=AmirAmj00&theme=blue_navy&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AmirAmj00&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
